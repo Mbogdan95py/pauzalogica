@@ -1,0 +1,2635 @@
+{
+  "date": "2026-12-13",
+  "locale": "ro-RO",
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T03:43:03.502Z",
+  "generationModel": "local",
+  "seed": "careu:2026-12-13:v6",
+  "theme": "geografie",
+  "title": "Pe hartă — provocările zilei",
+  "description": "Forme de relief, ape și locuri de pe glob. Jocuri noi, generate automat pentru astăzi.",
+  "games": [
+    {
+      "id": "2026-12-13-sudoku",
+      "type": "sudoku",
+      "title": "Sudoku zilnic",
+      "description": "Completează grila 9×9 astfel încât fiecare rând, coloană și bloc să conțină cifrele 1–9.",
+      "difficulty": "mediu",
+      "estimatedMinutes": 9,
+      "seed": "careu:2026-12-13:v6:sudoku",
+      "instructions": "Atinge o celulă și introdu o cifră de la 1 la 9. Fiecare cifră poate apărea o singură dată pe rând, pe coloană și în fiecare bloc de 3×3.",
+      "hints": [
+        "Caută rândurile, coloanele sau blocurile cu cele mai multe cifre completate.",
+        "Notează candidații posibili în celulele goale.",
+        "Dacă o cifră poate sta într-un singur loc dintr-un bloc, acela este locul ei."
+      ],
+      "puzzle": {
+        "size": 9,
+        "boxSize": 3,
+        "givens": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            3,
+            7,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7,
+            4,
+            8
+          ],
+          [
+            6,
+            0,
+            3,
+            0,
+            5,
+            0,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            7,
+            0,
+            9,
+            0,
+            6,
+            0,
+            3
+          ],
+          [
+            7,
+            3,
+            2,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            1,
+            7,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "solution": {
+        "grid": [
+          [
+            9,
+            7,
+            1,
+            8,
+            4,
+            6,
+            5,
+            3,
+            2
+          ],
+          [
+            8,
+            2,
+            4,
+            5,
+            3,
+            7,
+            9,
+            1,
+            6
+          ],
+          [
+            3,
+            5,
+            6,
+            9,
+            1,
+            2,
+            7,
+            4,
+            8
+          ],
+          [
+            6,
+            8,
+            3,
+            7,
+            5,
+            4,
+            2,
+            9,
+            1
+          ],
+          [
+            2,
+            9,
+            5,
+            3,
+            6,
+            1,
+            8,
+            7,
+            4
+          ],
+          [
+            4,
+            1,
+            7,
+            2,
+            9,
+            8,
+            6,
+            5,
+            3
+          ],
+          [
+            7,
+            3,
+            2,
+            4,
+            8,
+            9,
+            1,
+            6,
+            5
+          ],
+          [
+            5,
+            6,
+            8,
+            1,
+            7,
+            3,
+            4,
+            2,
+            9
+          ],
+          [
+            1,
+            4,
+            9,
+            6,
+            2,
+            5,
+            3,
+            8,
+            7
+          ]
+        ]
+      },
+      "validationMetadata": {
+        "givenCount": 32,
+        "emptyCount": 49,
+        "uniqueSolution": true,
+        "techniques": [
+          "Naked single",
+          "Hidden single"
+        ],
+        "solverDifficultyScore": 61
+      }
+    },
+    {
+      "id": "2026-12-13-rebus",
+      "type": "rebus",
+      "title": "Rebusul zilei",
+      "description": "Careu de cuvinte încrucișate pe tema „Pe hartă”.",
+      "difficulty": "greu",
+      "estimatedMinutes": 13,
+      "seed": "careu:2026-12-13:v6:rebus",
+      "instructions": "Completează cuvintele pe orizontală și verticală folosind definițiile numerotate. Scrie fără diacritice — ele se potrivesc automat.",
+      "hints": [
+        "Începe cu definițiile ale căror răspunsuri le știi sigur.",
+        "Literele din intersecții îți confirmă răspunsurile.",
+        "Lungimea răspunsului este afișată lângă definiție."
+      ],
+      "puzzle": {
+        "width": 12,
+        "height": 12,
+        "blocks": [
+          [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "numbers": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            13,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "entries": [
+          {
+            "number": 1,
+            "direction": "across",
+            "row": 0,
+            "col": 2,
+            "length": 5,
+            "clue": "Formă de relief foarte înaltă.",
+            "answer": "MUNTE"
+          },
+          {
+            "number": 2,
+            "direction": "down",
+            "row": 0,
+            "col": 5,
+            "length": 6,
+            "clue": "Aici joacă actorii pe scenă.",
+            "answer": "TEATRU"
+          },
+          {
+            "number": 3,
+            "direction": "down",
+            "row": 1,
+            "col": 1,
+            "length": 6,
+            "clue": "Cu ea auzim sunetele.",
+            "answer": "URECHE"
+          },
+          {
+            "number": 4,
+            "direction": "down",
+            "row": 1,
+            "col": 8,
+            "length": 5,
+            "clue": "Rumegător sprinten care ronțăie de toate.",
+            "answer": "CAPRĂ"
+          },
+          {
+            "number": 5,
+            "direction": "across",
+            "row": 2,
+            "col": 4,
+            "length": 5,
+            "clue": "Obiect care dă lumină.",
+            "answer": "LAMPĂ"
+          },
+          {
+            "number": 6,
+            "direction": "down",
+            "row": 2,
+            "col": 10,
+            "length": 5,
+            "clue": "Mobilă în care punem hainele.",
+            "answer": "DULAP"
+          },
+          {
+            "number": 7,
+            "direction": "across",
+            "row": 4,
+            "col": 1,
+            "length": 5,
+            "clue": "Se așază pe podea.",
+            "answer": "COVOR"
+          },
+          {
+            "number": 8,
+            "direction": "across",
+            "row": 5,
+            "col": 7,
+            "length": 5,
+            "clue": "Din el bem apă.",
+            "answer": "PAHAR"
+          },
+          {
+            "number": 8,
+            "direction": "down",
+            "row": 5,
+            "col": 7,
+            "length": 4,
+            "clue": "Animal de curte crescut pentru carne.",
+            "answer": "PORC"
+          },
+          {
+            "number": 9,
+            "direction": "down",
+            "row": 6,
+            "col": 4,
+            "length": 4,
+            "clue": "Animal de la care se tunde lâna.",
+            "answer": "OAIE"
+          },
+          {
+            "number": 10,
+            "direction": "across",
+            "row": 7,
+            "col": 3,
+            "length": 6,
+            "clue": "Loc întins, plin de copaci.",
+            "answer": "PĂDURE"
+          },
+          {
+            "number": 11,
+            "direction": "down",
+            "row": 8,
+            "col": 2,
+            "length": 4,
+            "clue": "Anotimpul cald al anului.",
+            "answer": "VARĂ"
+          },
+          {
+            "number": 12,
+            "direction": "across",
+            "row": 9,
+            "col": 1,
+            "length": 4,
+            "clue": "Întindere vastă de apă sărată.",
+            "answer": "MARE"
+          },
+          {
+            "number": 13,
+            "direction": "across",
+            "row": 11,
+            "col": 0,
+            "length": 4,
+            "clue": "Ridicătură de pământ mai mică decât muntele.",
+            "answer": "DEAL"
+          }
+        ]
+      },
+      "solution": {
+        "grid": [
+          [
+            "",
+            "",
+            "M",
+            "U",
+            "N",
+            "T",
+            "E",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "U",
+            "",
+            "",
+            "",
+            "E",
+            "",
+            "",
+            "C",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "R",
+            "",
+            "",
+            "L",
+            "A",
+            "M",
+            "P",
+            "A",
+            "",
+            "D",
+            ""
+          ],
+          [
+            "",
+            "E",
+            "",
+            "",
+            "",
+            "T",
+            "",
+            "",
+            "P",
+            "",
+            "U",
+            ""
+          ],
+          [
+            "",
+            "C",
+            "O",
+            "V",
+            "O",
+            "R",
+            "",
+            "",
+            "R",
+            "",
+            "L",
+            ""
+          ],
+          [
+            "",
+            "H",
+            "",
+            "",
+            "",
+            "U",
+            "",
+            "P",
+            "A",
+            "H",
+            "A",
+            "R"
+          ],
+          [
+            "",
+            "E",
+            "",
+            "",
+            "O",
+            "",
+            "",
+            "O",
+            "",
+            "",
+            "P",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "P",
+            "A",
+            "D",
+            "U",
+            "R",
+            "E",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "V",
+            "",
+            "I",
+            "",
+            "",
+            "C",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "M",
+            "A",
+            "R",
+            "E",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "R",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "D",
+            "E",
+            "A",
+            "L",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "validationMetadata": {
+        "wordCount": 14,
+        "intersectionRatio": 0.236,
+        "theme": "geografie"
+      }
+    },
+    {
+      "id": "2026-12-13-cuvinte-ascunse",
+      "type": "cuvinte-ascunse",
+      "title": "Cuvinte ascunse",
+      "description": "Găsește cuvintele pe tema „Pe hartă” ascunse în grilă.",
+      "difficulty": "usor",
+      "estimatedMinutes": 4,
+      "seed": "careu:2026-12-13:v6:cuvinte-ascunse",
+      "instructions": "Cuvintele sunt ascunse pe orizontală, verticală sau diagonală. Trage cu mouse-ul sau cu degetul peste litere pentru a selecta un cuvânt.",
+      "hints": [
+        "Caută mai întâi literele rare: Ș, Ț, X, Z.",
+        "Cuvintele lungi sunt mai ușor de reperat.",
+        "Bifează cuvintele găsite din listă."
+      ],
+      "puzzle": {
+        "width": 10,
+        "height": 10,
+        "grid": [
+          [
+            "V",
+            "Î",
+            "P",
+            "E",
+            "S",
+            "T",
+            "E",
+            "R",
+            "A",
+            "Ș"
+          ],
+          [
+            "P",
+            "O",
+            "D",
+            "E",
+            "A",
+            "I",
+            "P",
+            "J",
+            "C",
+            "T"
+          ],
+          [
+            "A",
+            "M",
+            "Ă",
+            "Ă",
+            "I",
+            "K",
+            "Ț",
+            "D",
+            "T",
+            "J"
+          ],
+          [
+            "N",
+            "Ș",
+            "Î",
+            "X",
+            "C",
+            "H",
+            "V",
+            "E",
+            "O",
+            "L"
+          ],
+          [
+            "T",
+            "A",
+            "P",
+            "P",
+            "A",
+            "A",
+            "N",
+            "A",
+            "R",
+            "A"
+          ],
+          [
+            "A",
+            "K",
+            "A",
+            "X",
+            "M",
+            "R",
+            "Ș",
+            "L",
+            "F",
+            "M"
+          ],
+          [
+            "L",
+            "J",
+            "D",
+            "K",
+            "P",
+            "T",
+            "L",
+            "C",
+            "I",
+            "P"
+          ],
+          [
+            "O",
+            "Ț",
+            "U",
+            "J",
+            "I",
+            "A",
+            "S",
+            "P",
+            "E",
+            "A"
+          ],
+          [
+            "N",
+            "D",
+            "R",
+            "Ș",
+            "E",
+            "F",
+            "C",
+            "S",
+            "G",
+            "F"
+          ],
+          [
+            "Î",
+            "J",
+            "E",
+            "M",
+            "U",
+            "N",
+            "T",
+            "E",
+            "E",
+            "X"
+          ]
+        ],
+        "words": [
+          {
+            "display": "PANTALON",
+            "normalized": "PANTALON"
+          },
+          {
+            "display": "PEȘTERĂ",
+            "normalized": "PESTERA"
+          },
+          {
+            "display": "CÂMPIE",
+            "normalized": "CAMPIE"
+          },
+          {
+            "display": "PĂDURE",
+            "normalized": "PADURE"
+          },
+          {
+            "display": "MUNTE",
+            "normalized": "MUNTE"
+          },
+          {
+            "display": "HARTĂ",
+            "normalized": "HARTA"
+          },
+          {
+            "display": "PODEA",
+            "normalized": "PODEA"
+          },
+          {
+            "display": "ACTOR",
+            "normalized": "ACTOR"
+          },
+          {
+            "display": "LAMPĂ",
+            "normalized": "LAMPA"
+          },
+          {
+            "display": "DEAL",
+            "normalized": "DEAL"
+          }
+        ]
+      },
+      "solution": {
+        "placements": [
+          {
+            "normalized": "PANTALON",
+            "row": 1,
+            "col": 0,
+            "dir": [
+              1,
+              0
+            ],
+            "cells": [
+              {
+                "row": 1,
+                "col": 0
+              },
+              {
+                "row": 2,
+                "col": 0
+              },
+              {
+                "row": 3,
+                "col": 0
+              },
+              {
+                "row": 4,
+                "col": 0
+              },
+              {
+                "row": 5,
+                "col": 0
+              },
+              {
+                "row": 6,
+                "col": 0
+              },
+              {
+                "row": 7,
+                "col": 0
+              },
+              {
+                "row": 8,
+                "col": 0
+              }
+            ]
+          },
+          {
+            "normalized": "PESTERA",
+            "row": 0,
+            "col": 2,
+            "dir": [
+              0,
+              1
+            ],
+            "cells": [
+              {
+                "row": 0,
+                "col": 2
+              },
+              {
+                "row": 0,
+                "col": 3
+              },
+              {
+                "row": 0,
+                "col": 4
+              },
+              {
+                "row": 0,
+                "col": 5
+              },
+              {
+                "row": 0,
+                "col": 6
+              },
+              {
+                "row": 0,
+                "col": 7
+              },
+              {
+                "row": 0,
+                "col": 8
+              }
+            ]
+          },
+          {
+            "normalized": "CAMPIE",
+            "row": 3,
+            "col": 4,
+            "dir": [
+              1,
+              0
+            ],
+            "cells": [
+              {
+                "row": 3,
+                "col": 4
+              },
+              {
+                "row": 4,
+                "col": 4
+              },
+              {
+                "row": 5,
+                "col": 4
+              },
+              {
+                "row": 6,
+                "col": 4
+              },
+              {
+                "row": 7,
+                "col": 4
+              },
+              {
+                "row": 8,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "normalized": "PADURE",
+            "row": 4,
+            "col": 2,
+            "dir": [
+              1,
+              0
+            ],
+            "cells": [
+              {
+                "row": 4,
+                "col": 2
+              },
+              {
+                "row": 5,
+                "col": 2
+              },
+              {
+                "row": 6,
+                "col": 2
+              },
+              {
+                "row": 7,
+                "col": 2
+              },
+              {
+                "row": 8,
+                "col": 2
+              },
+              {
+                "row": 9,
+                "col": 2
+              }
+            ]
+          },
+          {
+            "normalized": "MUNTE",
+            "row": 9,
+            "col": 3,
+            "dir": [
+              0,
+              1
+            ],
+            "cells": [
+              {
+                "row": 9,
+                "col": 3
+              },
+              {
+                "row": 9,
+                "col": 4
+              },
+              {
+                "row": 9,
+                "col": 5
+              },
+              {
+                "row": 9,
+                "col": 6
+              },
+              {
+                "row": 9,
+                "col": 7
+              }
+            ]
+          },
+          {
+            "normalized": "HARTA",
+            "row": 3,
+            "col": 5,
+            "dir": [
+              1,
+              0
+            ],
+            "cells": [
+              {
+                "row": 3,
+                "col": 5
+              },
+              {
+                "row": 4,
+                "col": 5
+              },
+              {
+                "row": 5,
+                "col": 5
+              },
+              {
+                "row": 6,
+                "col": 5
+              },
+              {
+                "row": 7,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "normalized": "PODEA",
+            "row": 1,
+            "col": 0,
+            "dir": [
+              0,
+              1
+            ],
+            "cells": [
+              {
+                "row": 1,
+                "col": 0
+              },
+              {
+                "row": 1,
+                "col": 1
+              },
+              {
+                "row": 1,
+                "col": 2
+              },
+              {
+                "row": 1,
+                "col": 3
+              },
+              {
+                "row": 1,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "normalized": "ACTOR",
+            "row": 0,
+            "col": 8,
+            "dir": [
+              1,
+              0
+            ],
+            "cells": [
+              {
+                "row": 0,
+                "col": 8
+              },
+              {
+                "row": 1,
+                "col": 8
+              },
+              {
+                "row": 2,
+                "col": 8
+              },
+              {
+                "row": 3,
+                "col": 8
+              },
+              {
+                "row": 4,
+                "col": 8
+              }
+            ]
+          },
+          {
+            "normalized": "LAMPA",
+            "row": 3,
+            "col": 9,
+            "dir": [
+              1,
+              0
+            ],
+            "cells": [
+              {
+                "row": 3,
+                "col": 9
+              },
+              {
+                "row": 4,
+                "col": 9
+              },
+              {
+                "row": 5,
+                "col": 9
+              },
+              {
+                "row": 6,
+                "col": 9
+              },
+              {
+                "row": 7,
+                "col": 9
+              }
+            ]
+          },
+          {
+            "normalized": "DEAL",
+            "row": 2,
+            "col": 7,
+            "dir": [
+              1,
+              0
+            ],
+            "cells": [
+              {
+                "row": 2,
+                "col": 7
+              },
+              {
+                "row": 3,
+                "col": 7
+              },
+              {
+                "row": 4,
+                "col": 7
+              },
+              {
+                "row": 5,
+                "col": 7
+              }
+            ]
+          }
+        ]
+      },
+      "validationMetadata": {
+        "wordCount": 10,
+        "allowsReversed": false,
+        "allowsDiagonal": false
+      }
+    },
+    {
+      "id": "2026-12-13-nonograma",
+      "type": "nonograma",
+      "title": "Nonograma zilei",
+      "description": "Colorează celulele corecte după indicii numerice și descoperă imaginea ascunsă.",
+      "difficulty": "mediu",
+      "estimatedMinutes": 8,
+      "seed": "careu:2026-12-13:v6:nonograma",
+      "instructions": "Numerele arată lungimile grupurilor de celule pline de pe fiecare rând și coloană, în ordine. Între grupuri există cel puțin o celulă goală. Folosește click stânga pentru plin și click dreapta (sau modul X) pentru gol.",
+      "hints": [
+        "Începe cu rândurile și coloanele cu indicii mari.",
+        "Marchează cu X celulele care sigur rămân goale.",
+        "Compară indicii de pe rând cu cei de pe coloană pentru fiecare celulă nesigură."
+      ],
+      "puzzle": {
+        "width": 10,
+        "height": 10,
+        "rowClues": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "colClues": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "solution": {
+        "grid": [
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      "validationMetadata": {
+        "filledRatio": 0.56,
+        "uniqueSolution": true,
+        "lineSolvable": true
+      }
+    },
+    {
+      "id": "2026-12-13-provocare-rapida",
+      "type": "provocare-rapida",
+      "title": "Provocarea rapidă",
+      "description": "Ghicește cuvântul zilei din 6 litere în cel mult 6 încercări.",
+      "difficulty": "mediu",
+      "estimatedMinutes": 4,
+      "seed": "careu:2026-12-13:v6:provocare-rapida",
+      "instructions": "Scrie un cuvânt românesc valid și apasă Enter. Verde = literă corectă pe poziția corectă; galben = litera există pe altă poziție; gri = litera nu apare.",
+      "hints": [
+        "Începe cu un cuvânt bogat în vocale.",
+        "Folosește literele galbene pe alte poziții.",
+        "Elimină literele gri din următoarele încercări."
+      ],
+      "puzzle": {
+        "length": 6,
+        "maxAttempts": 6
+      },
+      "solution": {
+        "answer": "FRUNTE"
+      },
+      "validationMetadata": {
+        "frequencyRank": 3
+      }
+    },
+    {
+      "id": "2026-12-13-secvente-logice",
+      "type": "secvente-logice",
+      "title": "Secvențe logice",
+      "description": "Descoperă regula și continuă șirul de numere.",
+      "difficulty": "greu",
+      "estimatedMinutes": 4,
+      "seed": "careu:2026-12-13:v6:secvente-logice",
+      "instructions": "Analizează șirul de numere și alege valoarea care înlocuiește semnul de întrebare.",
+      "hints": [
+        "Calculează diferența dintre termeni consecutivi.",
+        "Verifică dacă termenii se înmulțesc cu același număr.",
+        "Uneori regula combină doi pași alternativi."
+      ],
+      "puzzle": {
+        "sequence": [
+          9,
+          16,
+          25,
+          36,
+          49,
+          null
+        ],
+        "prompt": "Ce număr urmează în șir?",
+        "options": [
+          66,
+          64,
+          79,
+          62
+        ]
+      },
+      "solution": {
+        "answer": 64,
+        "rule": "Termenii sunt pătrate perfecte consecutive."
+      },
+      "validationMetadata": {
+        "ruleFamily": "patrate"
+      }
+    },
+    {
+      "id": "2026-12-13-kakuro",
+      "type": "kakuro",
+      "title": "Kakuro",
+      "description": "Completează grila cu cifre 1–9 astfel încât sumele de pe rânduri și coloane să corespundă.",
+      "difficulty": "greu",
+      "estimatedMinutes": 13,
+      "seed": "careu:2026-12-13:v6:kakuro",
+      "instructions": "Fiecare serie albă trebuie să însumeze exact numărul indicat în celula gri din stânga (pentru orizontal) sau de deasupra (pentru vertical). Într-o serie, cifrele nu se repetă.",
+      "hints": [
+        "Seriile scurte cu sume mici sau mari au puține combinații posibile.",
+        "O sumă de 3 pe două celule înseamnă 1 și 2.",
+        "Notează combinațiile posibile în colțul celulei."
+      ],
+      "puzzle": {
+        "width": 8,
+        "height": 8,
+        "cells": [
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            }
+          ],
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": 7
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": 15
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": 6
+            }
+          ],
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": 19,
+              "down": null
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "entry"
+            }
+          ],
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": 9,
+              "down": null
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "entry"
+            }
+          ],
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            }
+          ],
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": 11
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": 17
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            }
+          ],
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": 16,
+              "down": null
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            }
+          ],
+          [
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": 12,
+              "down": null
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "entry"
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            },
+            {
+              "kind": "block",
+              "right": null,
+              "down": null
+            }
+          ]
+        ]
+      },
+      "solution": {
+        "grid": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            9,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            6,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            7,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            8,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "validationMetadata": {
+        "entryCount": 10,
+        "uniqueSolution": true
+      }
+    },
+    {
+      "id": "2026-12-13-labirint",
+      "type": "labirint",
+      "title": "Labirintul zilei",
+      "description": "Găsește drumul de la intrare la ieșire.",
+      "difficulty": "mediu",
+      "estimatedMinutes": 4,
+      "seed": "careu:2026-12-13:v6:labirint",
+      "instructions": "Pornește din colțul din stânga-sus și ajungi în colțul din dreapta-jos. Folosește săgețile, mouse-ul sau degetul pentru a avansa prin coridoare.",
+      "hints": [
+        "Urmează mereu peretele din dreapta — te va scoate la ieșire.",
+        "Marchează mental intersecțiile deja vizitate.",
+        "Dacă te blochezi, întoarce-te la ultima intersecție."
+      ],
+      "puzzle": {
+        "width": 13,
+        "height": 13,
+        "walls": [
+          [
+            9,
+            7,
+            9,
+            7,
+            9,
+            7,
+            11,
+            11,
+            9,
+            7,
+            9,
+            5,
+            7
+          ],
+          [
+            12,
+            1,
+            0,
+            5,
+            6,
+            9,
+            6,
+            8,
+            6,
+            9,
+            0,
+            1,
+            3
+          ],
+          [
+            13,
+            2,
+            14,
+            9,
+            5,
+            0,
+            5,
+            0,
+            5,
+            2,
+            14,
+            10,
+            14
+          ],
+          [
+            9,
+            2,
+            9,
+            0,
+            7,
+            10,
+            9,
+            0,
+            7,
+            12,
+            7,
+            14,
+            11
+          ],
+          [
+            14,
+            8,
+            2,
+            8,
+            7,
+            14,
+            10,
+            8,
+            5,
+            7,
+            9,
+            5,
+            6
+          ],
+          [
+            9,
+            2,
+            10,
+            8,
+            1,
+            7,
+            10,
+            8,
+            7,
+            9,
+            6,
+            9,
+            7
+          ],
+          [
+            10,
+            10,
+            10,
+            10,
+            12,
+            3,
+            14,
+            8,
+            3,
+            8,
+            5,
+            6,
+            11
+          ],
+          [
+            14,
+            10,
+            14,
+            8,
+            3,
+            10,
+            9,
+            6,
+            8,
+            0,
+            3,
+            9,
+            2
+          ],
+          [
+            11,
+            14,
+            9,
+            2,
+            10,
+            14,
+            10,
+            13,
+            2,
+            14,
+            8,
+            6,
+            10
+          ],
+          [
+            8,
+            3,
+            14,
+            10,
+            12,
+            3,
+            14,
+            9,
+            0,
+            7,
+            8,
+            7,
+            14
+          ],
+          [
+            14,
+            8,
+            5,
+            2,
+            13,
+            0,
+            3,
+            14,
+            8,
+            3,
+            8,
+            5,
+            7
+          ],
+          [
+            13,
+            2,
+            13,
+            2,
+            9,
+            6,
+            8,
+            7,
+            10,
+            14,
+            8,
+            1,
+            7
+          ],
+          [
+            13,
+            6,
+            13,
+            6,
+            12,
+            7,
+            12,
+            7,
+            12,
+            7,
+            14,
+            12,
+            7
+          ]
+        ],
+        "start": {
+          "row": 0,
+          "col": 0
+        },
+        "end": {
+          "row": 12,
+          "col": 12
+        },
+        "algorithm": "prim"
+      },
+      "solution": {
+        "path": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 6
+          },
+          {
+            "row": 2,
+            "col": 7
+          },
+          {
+            "row": 3,
+            "col": 7
+          },
+          {
+            "row": 4,
+            "col": 7
+          },
+          {
+            "row": 5,
+            "col": 7
+          },
+          {
+            "row": 6,
+            "col": 7
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 10
+          },
+          {
+            "row": 8,
+            "col": 10
+          },
+          {
+            "row": 9,
+            "col": 10
+          },
+          {
+            "row": 10,
+            "col": 10
+          },
+          {
+            "row": 11,
+            "col": 10
+          },
+          {
+            "row": 11,
+            "col": 11
+          },
+          {
+            "row": 12,
+            "col": 11
+          },
+          {
+            "row": 12,
+            "col": 12
+          }
+        ]
+      },
+      "validationMetadata": {
+        "pathLength": 29,
+        "hasSolution": true
+      }
+    },
+    {
+      "id": "2026-12-13-anagrame",
+      "type": "anagrame",
+      "title": "Anagrame",
+      "description": "Rearanjează literele și descoperă cuvintele ascunse.",
+      "difficulty": "usor",
+      "estimatedMinutes": 3,
+      "seed": "careu:2026-12-13:v6:anagrame",
+      "instructions": "Fiecare rând conține literele amestecate ale unui cuvânt românesc. Scrie cuvântul corect — diacriticele nu sunt necesare.",
+      "hints": [],
+      "puzzle": {
+        "items": [
+          {
+            "scrambled": "MUNET",
+            "length": 5
+          },
+          {
+            "scrambled": "RAATH",
+            "length": 5
+          },
+          {
+            "scrambled": "AMRE",
+            "length": 4
+          },
+          {
+            "scrambled": "LVAE",
+            "length": 4
+          }
+        ],
+        "theme": "Pe hartă"
+      },
+      "solution": {
+        "answers": [
+          "MUNTE",
+          "HARTĂ",
+          "MARE",
+          "VALE"
+        ]
+      },
+      "validationMetadata": {
+        "averageLength": 4.5
+      }
+    }
+  ],
+  "fallbacks": {
+    "used": true,
+    "aiSource": "local-theme",
+    "swappedGames": [],
+    "notes": [
+      "Pachet construit fără AI, cu temă locală și jocuri algoritmice.",
+      "Verificarea anti-repetare a fost relaxată pentru a nu lăsa ziua goală."
+    ]
+  },
+  "contentHash": "d49f1c71503715a1818b2271150ebb22faf448f094b869edb74cae63b84e642c",
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "stage": "01-structura-json",
+        "passed": true
+      },
+      {
+        "stage": "02-schema-zod",
+        "passed": true
+      },
+      {
+        "stage": "03-ortografie",
+        "passed": true
+      },
+      {
+        "stage": "04-dictionar",
+        "passed": true
+      },
+      {
+        "stage": "05-duplicate-in-pachet",
+        "passed": true
+      },
+      {
+        "stage": "06-cuvinte-interzise",
+        "passed": true
+      },
+      {
+        "stage": "07-lungimi",
+        "passed": true
+      },
+      {
+        "stage": "08-intersectii",
+        "passed": true
+      },
+      {
+        "stage": "09-solver-independent",
+        "passed": true
+      },
+      {
+        "stage": "10-solutie-unica",
+        "passed": true
+      },
+      {
+        "stage": "11-dificultate",
+        "passed": true
+      },
+      {
+        "stage": "12-hash-continut",
+        "passed": true
+      },
+      {
+        "stage": "13-arhiva-dedup",
+        "passed": true,
+        "detail": "fără index (sărit)"
+      },
+      {
+        "stage": "14-test-randare",
+        "passed": true
+      }
+    ],
+    "validatedAt": "2026-11-29T03:43:03.510Z",
+    "validatorVersion": 1
+  }
+}
