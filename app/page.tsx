@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { formatRomanianDate, todayInTz } from '@/lib/date';
 import { contentConfig } from '@/lib/config';
@@ -91,6 +92,24 @@ export default function HomePage() {
               ))}
             </div>
           </section>
+
+          <aside aria-labelledby="transmutofile-heading" className="card mt-8 p-4 sm:p-5">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex min-w-0 items-start gap-3">
+                <Image src="/transmutofile-logo.svg" alt="" width={40} height={40} className="mt-1 shrink-0" />
+                <div>
+                  <p className="text-xs font-medium text-muted">Promovare</p>
+                  <h2 id="transmutofile-heading" className="text-lg font-bold">TransmutoFile</h2>
+                  <p className="mt-1 text-sm text-muted">
+                    Convertește gratuit poze, PDF-uri și fișiere Excel. Fișierele rămân pe dispozitivul tău.
+                  </p>
+                </div>
+              </div>
+              <a href="https://transmutofile.pages.dev/ro" className="btn-ghost self-start sm:shrink-0 sm:self-auto">
+                Încearcă TransmutoFile
+              </a>
+            </div>
+          </aside>
 
           <section className="mt-8" aria-labelledby="other-heading">
             <div className="flex items-center gap-2">

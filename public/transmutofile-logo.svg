@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="TransmutoFile">
+  <!--
+    The mark: a sheet whose corner is folded, with a forward arrow cut out of
+    it as negative space. One idea, two readings — a file, and a file becoming
+    something else — drawn as a single path with an even-odd hole so there is
+    no seam at any size. The arrow is the hole rather than an added shape, so
+    the mark still reads at 16px, where a thin glyph on a tile would fill in.
+
+    Geometry only: no gradients inside the glyph, no strokes, no effects. It
+    prints in one colour, embroiders, and stamps.
+  -->
+  <defs>
+    <linearGradient id="tf-mark" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563EB" />
+      <stop offset="0.45" stop-color="#1F7AD4" />
+      <stop offset="1" stop-color="#0D9488" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="48" height="48" rx="12.5" fill="url(#tf-mark)" />
+
+  <!-- Sheet + folded corner + arrow-shaped hole, in one even-odd path. -->
+  <path
+    fill="#ffffff"
+    fill-rule="evenodd"
+    d="M15.5 9h10.6a2 2 0 0 1 1.42.59l7.9 7.9A2 2 0 0 1 36 18.9V37a2 2 0 0 1-2 2H15.5a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2Zm12.6 4.33V17a1.5 1.5 0 0 0 1.5 1.5h3.67ZM18.4 23.05a1.6 1.6 0 0 0 0 3.2h5.9v2.52c0 1.36 1.6 2.09 2.63 1.2l5.02-4.33a1.6 1.6 0 0 0 0-2.42l-5.02-4.32c-1.03-.89-2.63-.16-2.63 1.2v2.95Z"
+  />
+</svg>

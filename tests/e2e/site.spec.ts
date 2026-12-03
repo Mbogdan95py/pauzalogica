@@ -21,6 +21,16 @@ test.describe('PauzaLogica.ro core flows', () => {
     }
   });
 
+  test('links to TransmutoFile from one labeled promotion on the home page', async ({ page }) => {
+    await page.goto('/');
+    const promotion = page.getByRole('complementary', { name: 'TransmutoFile' });
+    await expect(promotion.getByText('Promovare', { exact: true })).toBeVisible();
+    await expect(promotion.getByRole('link', { name: 'Încearcă TransmutoFile' })).toHaveAttribute(
+      'href',
+      'https://transmutofile.pages.dev/ro',
+    );
+  });
+
   test('opens Sudoku from the home page', async ({ page }) => {
     await page.goto('/');
     await page.getByRole('link', { name: 'Joacă Sudoku' }).first().click();
