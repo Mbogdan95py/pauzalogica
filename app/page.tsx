@@ -4,6 +4,7 @@ import { formatRomanianDate, todayInTz } from '@/lib/date';
 import { contentConfig } from '@/lib/config';
 import { resolveDateOnOrBefore, readPackage } from '@/lib/storage/content';
 import { gameOfType } from '@/lib/storage/queries';
+import { GAME_ROUTES } from '@/lib/ui/nav';
 import { CORE_HOME_GAME_TYPES, GAME_META } from '@/lib/schema/common';
 import type { Game } from '@/lib/schema/games';
 import { AdLeaderboard, AdMobileBanner } from '@/components/ads/Ads';
@@ -50,13 +51,11 @@ export default function HomePage() {
     (g) => !CORE_HOME_GAME_TYPES.includes(g.type) && !['careu'].includes(g.type),
   );
 
+  const featuredTypes = new Set(coreCards.map(({ game }) => game.type));
   const otherTiles = [
-    { type: 'integrame' as const, label: 'Integrame' },
-    { type: 'kakuro' as const, label: 'Kakuro' },
-    { type: 'anagrame' as const, label: 'Anagrame' },
-    { type: 'labirint' as const, label: 'Labirint' },
-    { type: 'rebus' as const, label: 'Careu clasic' },
-  ];
+    ...GAME_ROUTES,
+    { type: 'careu' as const, slug: 'rebus' },
+  ].filter(({ type }) => !featuredTypes.has(type));
 
   return (
     <div className="container-page py-6">
@@ -119,8 +118,8 @@ export default function HomePage() {
               </h2>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6">
-              {otherTiles.map((t) => (
-                <SmallGameTile key={t.label} type={t.type} label={t.label} />
+              {otherTiles.map(({ type }) => (
+                <SmallGameTile key={type} type={type} />
               ))}
               <Link
                 href="/jocuri"

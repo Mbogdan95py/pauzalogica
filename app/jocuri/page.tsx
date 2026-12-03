@@ -5,7 +5,7 @@ import { GAME_THEME } from '@/lib/ui/game-theme';
 import { latestDateWithGame } from '@/lib/storage/queries';
 import { buildMetadata } from '@/lib/ui/seo';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { GameGlyph } from '@/components/Icons';
+import { GamePreview } from '@/components/home/GamePreview';
 import { AdLeaderboard } from '@/components/ads/Ads';
 
 export const metadata = buildMetadata({
@@ -34,8 +34,8 @@ export default function Page() {
               href={latest ? `/${slug}/${latest}` : `/${slug}`}
               className="flex items-start gap-3 rounded-2xl border border-border bg-surface p-4 transition-colors hover:bg-surface-2"
             >
-              <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl ${theme.chip}`}>
-                <GameGlyph type={type} />
+              <span className="h-16 w-16 shrink-0">
+                <GamePreview type={type} />
               </span>
               <span>
                 <span className="block font-bold">{meta.label}</span>

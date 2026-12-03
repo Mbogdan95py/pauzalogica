@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import type { GameType } from '@/lib/schema/common';
 import { GAME_META } from '@/lib/schema/common';
-import { GAME_THEME } from '@/lib/ui/game-theme';
 import { GAME_SLUG } from '@/lib/ui/nav';
 import { AdRectangle } from '@/components/ads/Ads';
-import { GameGlyph, TrendingIcon, ChevronRight, StarIcon, BoltIcon } from '@/components/Icons';
+import { GamePreview } from './GamePreview';
+import { TrendingIcon, ChevronRight, StarIcon, BoltIcon } from '@/components/Icons';
 
 const POPULAR: Array<{ type: GameType; label: string; href: string }> = [
   { type: 'integrame', label: 'Integrame', href: '/integrame' },
@@ -26,8 +26,8 @@ export function HomeSidebar({ recommendation }: { recommendation: { type: GameTy
           {POPULAR.map((item) => (
             <li key={item.href}>
               <Link href={item.href} className="flex items-center gap-3 py-2.5 transition-colors hover:text-brand-ink">
-                <span className={`grid h-8 w-8 place-items-center rounded-lg ${GAME_THEME[item.type].chip}`}>
-                  <GameGlyph type={item.type} className="h-4 w-4" />
+                <span className="h-9 w-9 shrink-0">
+                  <GamePreview type={item.type} />
                 </span>
                 <span className="flex-1 text-sm font-medium">{item.label}</span>
                 <ChevronRight className="h-4 w-4 text-muted" />
