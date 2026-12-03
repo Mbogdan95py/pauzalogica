@@ -31,7 +31,7 @@ export default function Page() {
       </p>
       <h2 className="text-xl font-bold">Reclame</h2>
       <p>
-        Site-ul se susține prin reclame. Rețelele de publicitate se încarcă doar după ce îți dai acordul în
+        Când reclamele sunt active, rețelele de publicitate se încarcă după ce îți dai acordul în
         bannerul de cookie-uri. Dacă alegi „Doar esențiale”, nu se încarcă niciun script de publicitate, iar
         site-ul funcționează normal. Detalii în pagina{' '}
         <Link href="/cookie-uri" className="font-semibold text-brand-ink underline">

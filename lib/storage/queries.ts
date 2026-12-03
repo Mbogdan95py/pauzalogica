@@ -2,7 +2,8 @@ import type { GameType } from '@/lib/schema/common';
 import type { Game } from '@/lib/schema/games';
 import type { DailyPackage } from '@/lib/schema/pack';
 import { listDates, readPackage } from './content';
-import { compareDate } from '@/lib/date';
+import { compareDate, todayInTz } from '@/lib/date';
+import { contentConfig } from '@/lib/config';
 
 /**
  * Build-time queries over the content packages (Node-only). Used by server
@@ -23,9 +24,13 @@ export function datesWithGame(type: GameType): string[] {
   return out;
 }
 
+export function publishedDatesWithGame(type: GameType, through = todayInTz(contentConfig.timezone)): string[] {
+  return datesWithGame(type).filter((date) => compareDate(date, through) <= 0);
+}
+
 export function latestDateWithGame(type: GameType): string | null {
-  const dates = datesWithGame(type);
-  return dates.length ? dates[dates.length - 1]! : null;
+  const dates = publishedDatesWithGame(type);
+  return dates[dates.length - 1] ?? null;
 }
 
 /** Previous/next date that also has this game type (for in-game navigation). */

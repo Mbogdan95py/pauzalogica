@@ -49,9 +49,9 @@ export function HomeSidebar({ recommendation }: { recommendation: { type: GameTy
       {rec && recommendation && (
         <div className="rounded-2xl border border-nonograme/30 bg-nonograme/[0.06] p-4">
           <h3 className="flex items-center gap-2 font-bold">
-            <StarIcon className="h-4 w-4 text-nonograme" /> Recomandarea zilei
+            <StarIcon className="h-4 w-4 text-nonograme" /> Joc recomandat
           </h3>
-          <p className="mt-1 text-sm font-medium">Încearcă {rec.label} de azi!</p>
+          <p className="mt-1 text-sm font-medium">Încearcă {rec.label}!</p>
           <p className="text-sm text-muted">{rec.short}</p>
           <Link href={`/${GAME_SLUG[recommendation.type]}/${recommendation.date}`} className="btn-brand mt-3">
             Joacă acum →

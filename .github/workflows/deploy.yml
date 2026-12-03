@@ -1,7 +1,7 @@
 name: Deploy (Cloudflare Pages)
 
-# Rebuilds and deploys the site to Cloudflare Pages on every push to main,
-# including the automated daily content commits. Requires the repository secret
+# Publishes the latest main revision after human pushes or daily generation.
+# Requires the repository secret
 # CLOUDFLARE_API_TOKEN (a Cloudflare API token with the "Cloudflare Pages: Edit"
 # permission). The account id below is public (it appears in the dashboard URL).
 
@@ -9,6 +9,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_call:
+    secrets:
+      CLOUDFLARE_API_TOKEN:
+        required: true
 
 concurrency:
   group: cf-deploy
@@ -16,9 +20,14 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20

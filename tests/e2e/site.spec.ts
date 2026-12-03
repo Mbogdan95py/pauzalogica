@@ -5,8 +5,15 @@ const TODAY = '2026-07-24';
 test.describe('PauzaLogica.ro core flows', () => {
   test('home page loads with the day\'s challenges and no account UI', async ({ page }) => {
     await page.goto('/');
-    await expect(page.getByRole('heading', { name: 'Provocările de astăzi' })).toBeVisible();
-    await expect(page.getByText('Joacă gratuit, fără cont.')).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Jocuri de logică și cuvinte' })).toBeVisible();
+    await expect(page.getByRole('main').getByText('Joacă gratuit, fără cont.', { exact: false })).toBeVisible();
+    const edition = page.locator('#edition-heading time');
+    await expect(edition).toHaveAttribute('datetime', /^\d{4}-\d{2}-\d{2}$/);
+    const date = await edition.getAttribute('datetime');
+    await expect(page.getByRole('link', { name: 'Joacă Sudoku', exact: true })).toHaveAttribute('href', '/sudoku/' + date + '/');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+      await page.evaluate(() => window.innerWidth),
+    );
 
     // No authentication / account elements anywhere.
     for (const forbidden of ['Autentificare', 'Înregistrare', 'Contul meu', 'Profil', 'Log in', 'Sign up']) {
@@ -19,6 +26,17 @@ test.describe('PauzaLogica.ro core flows', () => {
     await page.getByRole('link', { name: 'Joacă Sudoku' }).first().click();
     await expect(page).toHaveURL(/\/sudoku\/\d{4}-\d{2}-\d{2}\//);
     await expect(page.getByRole('grid', { name: 'Grilă Sudoku' })).toBeVisible();
+  });
+
+  test('Sudoku offers a practical guide and starts from a published edition', async ({ page }) => {
+    await page.goto('/sudoku/');
+    await expect(page.getByRole('heading', { name: 'Cum rezolvi un Sudoku 9×9' })).toBeVisible();
+    await expect(page.getByText('Exemplu practic', { exact: true })).toBeVisible();
+    const href = await page.getByRole('link', { name: /Joacă ediția din/ }).getAttribute('href');
+    const date = href?.match(/\d{4}-\d{2}-\d{2}/)?.[0];
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    expect(date).toBeDefined();
+    expect(date! <= today).toBe(true);
   });
 
   test('Sudoku input is saved locally and survives a reload', async ({ page }) => {
@@ -62,7 +80,7 @@ test.describe('PauzaLogica.ro core flows', () => {
     await page.getByLabel('Joc').selectOption('sudoku');
     await expect(page.getByRole('link', { name: /Sudoku ·/ }).first()).toBeVisible();
     // Open a day.
-    await page.getByRole('link', { name: /iulie|august/ }).first().click();
+    await page.locator('a[href^="/arhiva/2"]').first().click();
     await expect(page).toHaveURL(/\/arhiva\/\d{4}-\d{2}-\d{2}\//);
   });
 
@@ -78,7 +96,7 @@ test.describe('resilience', () => {
     // Simulate an ad blocker: abort all ad-network requests.
     await page.route(/googlesyndication|adservice|doubleclick|adsbygoogle/, (route) => route.abort());
     await page.goto('/');
-    await expect(page.getByRole('heading', { name: 'Provocările de astăzi' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Jocuri de logică și cuvinte' })).toBeVisible();
     await page.goto(`/sudoku/${TODAY}/`);
     await expect(page.getByRole('grid', { name: 'Grilă Sudoku' })).toBeVisible();
   });

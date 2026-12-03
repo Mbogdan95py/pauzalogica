@@ -1,13 +1,11 @@
 name: Generează conținut zilnic
 
-# Runs every day at 02:10 Europe/Bucharest. GitHub cron is UTC, and Bucharest is
-# UTC+2 (EET) / UTC+3 (EEST). We schedule both 00:10 and 23:10 UTC so the job
-# fires at 02:10 local year-round; the generator itself is idempotent, so the
-# "extra" run each day simply finds the buffer already full and does nothing.
+# Rebuild after the local calendar changes, even when today's games
+# are already present in the content buffer.
 on:
   schedule:
-    - cron: '10 0 * * *'   # 02:10 EET (winter)
-    - cron: '10 23 * * *'  # 02:10 EEST (summer)
+    - cron: '20 0 * * *'
+      timezone: Europe/Bucharest
   workflow_dispatch:
     inputs:
       date:
@@ -51,21 +49,22 @@ jobs:
           OPENAI_FALLBACK_MODEL: ${{ secrets.OPENAI_FALLBACK_MODEL || 'gpt-4o' }}
           CONTENT_GENERATION_SECRET: ${{ secrets.CONTENT_GENERATION_SECRET }}
           CONTENT_TZ: Europe/Bucharest
+          REQUESTED_DATE: ${{ github.event.inputs.date }}
+          FORCE_GENERATION: ${{ github.event.inputs.force }}
           # Full anti-repeat windows in production (see docs/content-pipeline.md).
           CAREU_DEDUP_DEFINITION: '180'
           CAREU_DEDUP_ANSWER: '180'
           CAREU_DEDUP_THEME: '60'
           CAREU_DEDUP_WORDSET: '60'
         run: |
-          if [ -n "${{ github.event.inputs.date }}" ]; then
-            EXTRA="--date=${{ github.event.inputs.date }}"
-          else
-            EXTRA="--fill-buffer"
+          args=(--fill-buffer)
+          if [ -n "$REQUESTED_DATE" ]; then
+            args=("--date=$REQUESTED_DATE")
           fi
-          if [ "${{ github.event.inputs.force }}" = "true" ]; then
-            EXTRA="$EXTRA --force"
+          if [ "$FORCE_GENERATION" = "true" ]; then
+            args+=(--force)
           fi
-          npm run generate -- $EXTRA
+          npm run generate -- "${args[@]}"
 
       - name: Validate all content
         run: npm run validate
@@ -90,19 +89,16 @@ jobs:
           git config user.name "careu-bot"
           git config user.email "bot@pauzalogica.ro"
           COUNT=$(git diff --cached --name-only -- 'content/daily/*.json' | wc -l | tr -d ' ')
-          # Fără [skip ci]: push-ul trebuie să declanșeze redeploy-ul pe host.
-          # CI-ul (ci.yml) ignoră oricum modificările din content/ (paths-ignore).
           git commit -m "content: pachete zilnice noi ($COUNT fișiere)"
           git push
-
-      # Deployment: Vercel/Cloudflare auto-redeploy on push. Uncomment to trigger
-      # an explicit deploy hook instead.
-      # - name: Trigger redeploy
-      #   if: steps.diff.outputs.changed == 'true' && env.DEPLOY_HOOK != ''
-      #   env:
-      #     DEPLOY_HOOK: ${{ secrets.DEPLOY_HOOK_URL }}
-      #   run: curl -fsS -X POST "$DEPLOY_HOOK"
 
       - name: Content status summary
         if: always()
         run: npm run content:status || true
+
+  deploy:
+    needs: generate
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/deploy.yml
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

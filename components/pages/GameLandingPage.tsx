@@ -1,23 +1,23 @@
 import Link from 'next/link';
 import type { GameType } from '@/lib/schema/common';
 import { GAME_META, DIFFICULTY_LABEL } from '@/lib/schema/common';
-import { datesWithGame, latestDateWithGame, gameOfType } from '@/lib/storage/queries';
+import { publishedDatesWithGame, gameOfType } from '@/lib/storage/queries';
 import { readPackage } from '@/lib/storage/content';
 import { GAME_SLUG } from '@/lib/ui/nav';
-import { formatRomanianDate, compareDate } from '@/lib/date';
+import { formatRomanianDate } from '@/lib/date';
 import { GAME_THEME } from '@/lib/ui/game-theme';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { AdLeaderboard } from '@/components/ads/Ads';
+import { GAME_GUIDES } from '@/lib/ui/game-guides';
 import { GameGlyph, ClockIcon } from '@/components/Icons';
 
 /** Landing page for a game type: intro + play-today CTA + recent days list. */
 export function GameLandingPage({ type, intro }: { type: GameType; intro: string }) {
   const meta = GAME_META[type];
   const slug = GAME_SLUG[type];
-  const latest = latestDateWithGame(type);
-  const recent = datesWithGame(type)
-    .sort((a, b) => compareDate(b, a))
-    .slice(0, 14);
+  const recent = publishedDatesWithGame(type).reverse().slice(0, 14);
+  const latest = recent[0];
+  const guide = GAME_GUIDES[type];
 
   return (
     <div className="container-page py-6">
@@ -38,10 +38,23 @@ export function GameLandingPage({ type, intro }: { type: GameType; intro: string
 
       {latest ? (
         <Link href={`/${slug}/${latest}`} className="btn-brand mt-5">
-          Joacă provocarea de azi →
+          Joacă ediția din {formatRomanianDate(latest)}
         </Link>
       ) : (
         <p className="mt-5 text-muted">Momentan nu există o provocare disponibilă. Revino curând!</p>
+      )}
+
+      {guide && (
+        <section className="card mt-8 max-w-3xl p-5 sm:p-6" aria-labelledby="how-to-play">
+          <h2 id="how-to-play" className="text-xl font-bold">{guide.title}</h2>
+          <ol className="mt-3 list-decimal space-y-3 pl-5 text-muted">
+            {guide.steps.map((step) => <li key={step}>{step}</li>)}
+          </ol>
+          <p className="mt-5 rounded-xl bg-surface-2 p-4 text-sm">
+            <strong>Exemplu practic</strong>
+            <span className="mt-1 block">{guide.example}</span>
+          </p>
+        </section>
       )}
 
       {recent.length > 0 && (

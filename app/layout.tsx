@@ -4,7 +4,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { CookieBanner } from '@/components/CookieBanner';
 import { THEME_BOOTSTRAP_SCRIPT } from '@/lib/client/preferences';
-import { siteConfig } from '@/lib/config';
+import { adsConfig, siteConfig } from '@/lib/config';
 import { websiteJsonLd } from '@/lib/ui/seo';
 
 export const metadata: Metadata = {
@@ -38,12 +38,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="flex min-h-screen flex-col">
         {/* Applies saved theme before paint to avoid a flash of the wrong theme. */}
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOTSTRAP_SCRIPT }} />
-        {/* Google AdSense loader — ownership verification + ad serving. */}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5553617709546966"
-          crossOrigin="anonymous"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd()) }}
@@ -56,7 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
         <Footer />
-        <CookieBanner />
+        {adsConfig.enabled && <CookieBanner />}
       </body>
     </html>
   );
