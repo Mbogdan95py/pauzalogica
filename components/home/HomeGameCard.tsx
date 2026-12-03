@@ -12,11 +12,11 @@ export function HomeGameCard({ game, date, title }: { game: Game; date: string; 
   const slug = GAME_SLUG[game.type];
   return (
     <div className={`flex flex-col rounded-2xl border border-border p-4 ${theme.cardBg}`}>
-      <div className="text-center">
+      <div className="flex-1 text-center">
         <h3 className="font-bold">{title ?? meta.label}</h3>
         <p className={`text-sm font-semibold ${theme.text}`}>{DIFFICULTY_LABEL[game.difficulty]}</p>
       </div>
-      <div className="mx-auto my-3 aspect-square w-full max-w-[150px]">
+      <div className="mx-auto my-3 aspect-square w-full max-w-[208px]">
         <GamePreview type={game.type} />
       </div>
       <Link
