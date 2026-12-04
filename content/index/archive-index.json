@@ -8022,5 +8022,108 @@
         "difficulty": "mediu"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "În familie — provocările zilei",
+    "theme": "familie",
+    "contentHash": "4bd404a5ebcce102de9b4a57cfa96cd441a4c8e6e52bb776c67874c624b906e1",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2026-12-17-sudoku",
+        "type": "sudoku",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-17-rebus",
+        "type": "rebus",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-17-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-17-nonograma",
+        "type": "nonograma",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-17-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-17-labirint",
+        "type": "labirint",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-17-kakuro",
+        "type": "kakuro",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-17-anagrame",
+        "type": "anagrame",
+        "difficulty": "mediu"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Pe drum — provocările zilei",
+    "theme": "transport",
+    "contentHash": "4bcdd31239218e047b1059d2af5274df09395d520a7f4c2e34cae670da9a873d",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2026-12-18-sudoku",
+        "type": "sudoku",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-18-rebus",
+        "type": "rebus",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-18-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-18-nonograma",
+        "type": "nonograma",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-18-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-18-integrame",
+        "type": "integrame",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-18-kakuro",
+        "type": "kakuro",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-18-labirint",
+        "type": "labirint",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-18-anagrame",
+        "type": "anagrame",
+        "difficulty": "usor"
+      }
+    ]
   }
 ]
