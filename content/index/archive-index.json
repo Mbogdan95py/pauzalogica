@@ -8380,5 +8380,59 @@
         "difficulty": "usor"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "În bucătărie — provocările zilei",
+    "theme": "mancare",
+    "contentHash": "88ac87f1d8fe0c5a66b8b96da6c58c2d2d60ed968c53b1a7911239e895462751",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2026-12-24-sudoku",
+        "type": "sudoku",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-24-rebus",
+        "type": "rebus",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-24-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-24-nonograma",
+        "type": "nonograma",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-24-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-24-integrame",
+        "type": "integrame",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-24-kakuro",
+        "type": "kakuro",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-24-labirint",
+        "type": "labirint",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-24-anagrame",
+        "type": "anagrame",
+        "difficulty": "mediu"
+      }
+    ]
   }
 ]
