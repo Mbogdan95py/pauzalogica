@@ -8542,5 +8542,54 @@
         "difficulty": "mediu"
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Note și melodii — provocările zilei",
+    "theme": "muzica",
+    "contentHash": "2335db2d7ea1d24f9ad5aa0cf36b533dbd42b2a94aa19bde26accd04267d09b0",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2026-12-27-sudoku",
+        "type": "sudoku",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-27-rebus",
+        "type": "rebus",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-27-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-27-nonograma",
+        "type": "nonograma",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-27-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-27-kakuro",
+        "type": "kakuro",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-27-labirint",
+        "type": "labirint",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-27-anagrame",
+        "type": "anagrame",
+        "difficulty": "usor"
+      }
+    ]
   }
 ]
