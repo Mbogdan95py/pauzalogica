@@ -8591,5 +8591,54 @@
         "difficulty": "usor"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Anotimpuri și timp — provocările zilei",
+    "theme": "timp",
+    "contentHash": "d3ff708d8a471880e7dfde5c25419f0e3cda00041febd42daf9f20c80e4cb415",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2026-12-28-sudoku",
+        "type": "sudoku",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-28-rebus",
+        "type": "rebus",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-28-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-28-nonograma",
+        "type": "nonograma",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-28-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2026-12-28-anagrame",
+        "type": "anagrame",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2026-12-28-kakuro",
+        "type": "kakuro",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2026-12-28-labirint",
+        "type": "labirint",
+        "difficulty": "usor"
+      }
+    ]
   }
 ]
