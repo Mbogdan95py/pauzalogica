@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T16:07:23.264Z",
-  "today": "2026-12-15",
-  "totalPackages": 179,
+  "generatedAt": "2026-12-16T09:55:41.856Z",
+  "today": "2026-12-16",
+  "totalPackages": 180,
   "bufferDays": 14,
-  "nextAvailableDate": "2026-12-16",
-  "latestDate": "2026-12-29",
-  "validatedGames": 1416,
-  "fallbackDays": 137,
-  "lastRunAt": "2026-12-15T16:07:23.159Z",
+  "nextAvailableDate": "2026-12-17",
+  "latestDate": "2026-12-30",
+  "validatedGames": 1425,
+  "fallbackDays": 138,
+  "lastRunAt": "2026-12-16T09:55:41.750Z",
   "lastRunOk": true
 }
