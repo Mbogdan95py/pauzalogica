@@ -8851,5 +8851,54 @@
         "difficulty": "usor"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Lumea sportului — provocările zilei",
+    "theme": "sport",
+    "contentHash": "9b6428c8df9d9127a1df33049081e27cb3b8473bea2759555020f3ca00c1c326",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2027-01-02-sudoku",
+        "type": "sudoku",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-02-rebus",
+        "type": "rebus",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-02-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-02-nonograma",
+        "type": "nonograma",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-02-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-02-kakuro",
+        "type": "kakuro",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-02-labirint",
+        "type": "labirint",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-02-anagrame",
+        "type": "anagrame",
+        "difficulty": "mediu"
+      }
+    ]
   }
 ]
