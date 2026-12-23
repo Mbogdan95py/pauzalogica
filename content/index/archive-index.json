@@ -9052,5 +9052,59 @@
         "difficulty": "usor"
       }
     ]
+  },
+  {
+    "date": "2027-01-06",
+    "title": "Viața la oraș — provocările zilei",
+    "theme": "oras",
+    "contentHash": "d61d0f19f91bb748045398f1b38bc446060d85c69bc23600b466e91990a13af7",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2027-01-06-sudoku",
+        "type": "sudoku",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-06-rebus",
+        "type": "rebus",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-06-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-06-nonograma",
+        "type": "nonograma",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-06-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-06-secvente-logice",
+        "type": "secvente-logice",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-06-kakuro",
+        "type": "kakuro",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-06-labirint",
+        "type": "labirint",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-06-anagrame",
+        "type": "anagrame",
+        "difficulty": "usor"
+      }
+    ]
   }
 ]
