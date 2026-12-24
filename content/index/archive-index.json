@@ -9106,5 +9106,59 @@
         "difficulty": "usor"
       }
     ]
+  },
+  {
+    "date": "2027-01-07",
+    "title": "În mijlocul naturii — provocările zilei",
+    "theme": "natura",
+    "contentHash": "741fdc0bf70117e91d11456dd9810949b98eea43ea29615da87676e31bb500c9",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2027-01-07-sudoku",
+        "type": "sudoku",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-07-rebus",
+        "type": "rebus",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-07-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-07-nonograma",
+        "type": "nonograma",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-07-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-07-cuvant-misterios",
+        "type": "cuvant-misterios",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-07-kakuro",
+        "type": "kakuro",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-07-labirint",
+        "type": "labirint",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-07-anagrame",
+        "type": "anagrame",
+        "difficulty": "mediu"
+      }
+    ]
   }
 ]
