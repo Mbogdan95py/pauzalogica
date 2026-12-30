@@ -9415,5 +9415,59 @@
         "difficulty": "usor"
       }
     ]
+  },
+  {
+    "date": "2027-01-13",
+    "title": "Pe drum — provocările zilei",
+    "theme": "transport",
+    "contentHash": "27a6fc4fbd42f13474383e249f483343f3c1d27e4ee7565e70acde38b270d6f6",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2027-01-13-sudoku",
+        "type": "sudoku",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-13-rebus",
+        "type": "rebus",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-13-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-13-nonograma",
+        "type": "nonograma",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-13-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-13-cuvant-misterios",
+        "type": "cuvant-misterios",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-13-kakuro",
+        "type": "kakuro",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-13-labirint",
+        "type": "labirint",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-13-anagrame",
+        "type": "anagrame",
+        "difficulty": "usor"
+      }
+    ]
   }
 ]
