@@ -9567,5 +9567,54 @@
         "difficulty": "mediu"
       }
     ]
+  },
+  {
+    "date": "2027-01-16",
+    "title": "Pe hartă — provocările zilei",
+    "theme": "geografie",
+    "contentHash": "3fb01eadaa4ce58b96b7be2c082746d33f7a2babedf387f3e40c59160c85ff1c",
+    "fallbackUsed": true,
+    "games": [
+      {
+        "id": "2027-01-16-sudoku",
+        "type": "sudoku",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-16-rebus",
+        "type": "rebus",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-16-cuvinte-ascunse",
+        "type": "cuvinte-ascunse",
+        "difficulty": "mediu"
+      },
+      {
+        "id": "2027-01-16-nonograma",
+        "type": "nonograma",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-16-provocare-rapida",
+        "type": "provocare-rapida",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-16-labirint",
+        "type": "labirint",
+        "difficulty": "greu"
+      },
+      {
+        "id": "2027-01-16-kakuro",
+        "type": "kakuro",
+        "difficulty": "usor"
+      },
+      {
+        "id": "2027-01-16-anagrame",
+        "type": "anagrame",
+        "difficulty": "mediu"
+      }
+    ]
   }
 ]
